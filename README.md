@@ -7,8 +7,8 @@
 </p>
 
 [![Platform - TryHackMe](https://img.shields.io/badge/Platform-TryHackMe-red?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
-[![Rooms Solved](https://img.shields.io/badge/Rooms%20Completed-1%20Solved-success?style=for-the-badge&logo=checkmarx&logoColor=white)](./README.md)
-[![Flags Captured](https://img.shields.io/badge/Flags%20Captured-2%20%2F%202%20(100%25)-brightgreen?style=for-the-badge&logo=adblock&logoColor=white)](./README.md)
+[![Rooms Solved](https://img.shields.io/badge/Rooms%20Completed-2%20Solved-success?style=for-the-badge&logo=checkmarx&logoColor=white)](./README.md)
+[![Flags Captured](https://img.shields.io/badge/Flags%20Captured-5%20%2F%205%20(100%25)-brightgreen?style=for-the-badge&logo=adblock&logoColor=white)](./README.md)
 [![Standards](https://img.shields.io/badge/Frameworks-MITRE%20ATT%26CK%20%7C%20CVSS%20v3.1-orange?style=for-the-badge&logo=shield&logoColor=white)](https://attack.mitre.org/)
 
 </div>
@@ -48,7 +48,7 @@ To ensure maximum discoverability on GitHub Search and Google, this repository t
 | Room Category / Difficulty | Active Rooms | Completed | Primary Competencies & Focus Areas |
 | :--- | :---: | :---: | :--- |
 | 🟢 **Easy Rooms** | — | 🟡 *Planned* | Basic port scanning, anonymous FTP/SMB, weak web passwords, basic SUID |
-| 🟡 **Medium Rooms** | 1 | 🟢 **1 / 1** | Hash cracking, backup archive forensics, sudo script command injection, web shells |
+| 🟡 **Medium Rooms** | 2 | 🟢 **2 / 2** | Hash cracking, backup archive forensics, sudo script command injection, Active Directory Kerberos AS-REP Roasting & DCSync |
 | 🔴 **Hard Rooms** | — | 🟡 *Planned* | Web application CVE exploitation, pivoting, Active Directory, advanced privesc |
 | 🟣 **Insane Rooms** | — | 🟡 *Planned* | Multi-host networks, custom buffer overflows, chained kernel exploits |
 | 🎓 **Learning Paths** | — | 🟡 *Planned* | Jr Penetration Tester, Offensive Pentesting, Web Fundamentals |
@@ -61,6 +61,7 @@ To ensure maximum discoverability on GitHub Search and Google, this repository t
 
 | Date | Machine Name | OS | Difficulty | Key Vulnerabilities & Exploitation Path | Flags | Walkthrough Link |
 | :--- | :--- | :---: | :---: | :--- | :---: | :---: |
+| 2026-11-25 | **Attacktive Directory** | 🪟 Windows | 🟡 Medium | Kerberos user enumeration (Kerbrute), AS-REP Roasting (GetNPUsers), John password cracking, SMB backup credential extraction, DRSUAPI NTDS.dit DCSync, Evil-WinRM Pass-the-Hash | 3 / 3 | [Read Walkthrough](./attacktivedirectory/README.md) |
 | 2026-10-01 | **Cyborg** | 🐧 Linux | 🟡 Medium | Apache directory indexing, Squid proxy password cracking (`md5crypt`), Borg encrypted backup extraction, Sudo script command injection (`backup.sh -c`) | 2 / 2 | [Read Walkthrough](./cyborg/README.md) |
 
 <br>
@@ -73,7 +74,10 @@ Cross-reference of demonstrated offensive skills against industry vulnerability 
 
 | Vulnerability / Attack Surface | Standard Mapping | Machine Demonstrating Skill | Severity |
 | :--- | :--- | :--- | :---: |
+| **DCSync / Directory Replication Abuse** | MITRE ATT&CK `T1003.006` | [Attacktive Directory](./attacktivedirectory/README.md) | 🔴 **Critical (9.8)** |
 | **Sudo Command Substitution Injection** | MITRE ATT&CK `T1548.003` | [Cyborg](./cyborg/README.md) | 🔴 **Critical (9.8)** |
+| **Pass-the-Hash Remote Administration** | MITRE ATT&CK `T1550.002` | [Attacktive Directory](./attacktivedirectory/README.md) | 🔴 **High (8.8)** |
+| **AS-REP Roasting (Kerberos)** | MITRE ATT&CK `T1558.004` | [Attacktive Directory](./attacktivedirectory/README.md) | 🔴 **High (7.5)** |
 | **Encrypted Backup Archive Exposure (Borg)**| MITRE ATT&CK `T1005` | [Cyborg](./cyborg/README.md) | 🔴 **High (7.5)** |
 | **Sensitive Configuration & Hash Exposure** | OWASP A05:2021 — Security Misconfiguration | [Cyborg](./cyborg/README.md) | 🔴 **High (7.5)** |
 | **Weak Password Hashing (`md5crypt`)** | OWASP A02:2021 — Cryptographic Failures | [Cyborg](./cyborg/README.md) | 🟡 **Medium (5.3)** |
