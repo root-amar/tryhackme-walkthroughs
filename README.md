@@ -102,3 +102,13 @@ Scaffold new room walkthroughs in a single command using the built-in PowerShell
 
 ## ⚖️ Disclaimer & Code of Ethics
 All security evaluations, vulnerability research, and exploit demonstrations documented in this repository were conducted strictly in authorized, isolated CTF lab environments provided by **TryHackMe** for educational and certification training purposes. These techniques must never be applied against unauthorized systems or computer networks without prior explicit written consent.
+
+---
+
+## 🔗 Author, Portfolio & Related Repositories
+
+- **Author:** Amar P. (`0XAMAR`) — Penetration Tester & Security Researcher
+- **Portfolio Website:** [https://root-amar.vercel.app/](https://root-amar.vercel.app/)
+- **TryHackMe Track on Portfolio:** [https://root-amar.vercel.app/projects/tryhackme](https://root-amar.vercel.app/projects/tryhackme)
+- **GitHub Profile:** [https://github.com/root-amar](https://github.com/root-amar)
+- **Related Repositories:** [INE Labs & Walkthroughs](https://github.com/root-amar/INE) · [Pentest Garage Walkthroughs](https://github.com/root-amar/pentest-garage-walkthroughs) · [Attack Path Visualizer](https://github.com/root-amar/attack-path-visualizer) · [Portfolio Source](https://github.com/root-amar/amar-portfolio)
